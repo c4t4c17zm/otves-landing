@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Отвес — ремонт квартир с фиксированной сметой в Новоречинске</title>
+  <meta name="description" content="Косметический, капитальный и дизайнерский ремонт квартир. Смета фиксируется в договоре, фотоотчёт каждую пятницу, гарантия 3 года. Вымышленная компания, проект для портфолио.">
+  <meta name="theme-color" content="#e4e6e2">
+  <meta property="og:title" content="Отвес — ремонт квартир с фиксированной сметой">
+  <meta property="og:description" content="Учебный лендинг вымышленной ремонтной мастерской">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Иконки (набор в стиле lucide, линия 1.5) -->
+  <svg width="0" height="0" class="sprite" aria-hidden="true">
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-mark" viewBox="0 0 24 24"><path d="M12 1.5v7" stroke-width="1.75"/><path d="M7.5 8.5h9L12 21z" fill="currentColor" stroke="none"/></symbol>
+  </svg>
+
+  <a class="skip" href="#main">Перейти к содержимому</a>
+
+  <header class="header" data-header>
+    <div class="wrap header__row">
+      <a class="logo" href="#top" aria-label="Отвес — на главную">
+        <svg class="logo__mark" aria-hidden="true"><use href="#i-mark"/></svg>
+        <span>Отвес</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Разделы">
+        <a href="#services">Услуги и цены</a>
+        <a href="#works">Работы</a>
+        <a href="#steps">Как работаем</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <a class="header__phone" href="tel:+79000000000" data-goal="phone_click" data-goal-place="header">+7 900 000-00-00</a>
+      <a class="btn btn--primary btn--sm header__cta" href="#request" data-goal="cta_click" data-goal-place="header">Заявка</a>
+
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav" data-menu-btn>
+        <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg>
+        <span class="visually-hidden">Меню</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Первый экран -->
+    <section class="hero" id="top">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <h1 class="hero__title">Ремонт квартир по&nbsp;смете, которая не&nbsp;растёт</h1>
+          <p class="hero__lead">Делаем косметический, капитальный и&nbsp;дизайнерский ремонт в&nbsp;Новоречинске. Цена работ фиксируется в&nbsp;договоре: если мы ошиблись в&nbsp;расчёте, разницу оплачиваем сами.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#request" data-goal="cta_click" data-goal-place="hero">
+              Оставить заявку
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#works" data-goal="cta_click" data-goal-place="hero_works">Смотреть работы</a>
+          </div>
+          <ul class="hero__facts">
+            <li><span class="mono">3 года</span> гарантии на&nbsp;все работы</li>
+            <li><span class="mono">20%</span> максимальная предоплата</li>
+            <li><span class="mono">0 ₽</span> за&nbsp;выезд на&nbsp;замер и&nbsp;смету</li>
+          </ul>
+        </div>
+
+        <!-- Калькулятор: оффер в рабочем виде -->
+        <form class="calc" id="calc" aria-labelledby="calc-title" novalidate>
+          <div class="calc__head">
+            <h2 class="calc__title" id="calc-title">Сколько стоит ваш ремонт</h2>
+            <p class="calc__note">Работы без материалов</p>
+          </div>
+
+          <fieldset class="calc__types">
+            <legend class="visually-hidden">Тип ремонта</legend>
+            <label class="seg">
+              <input type="radio" name="type" value="cosmetic" data-rate="4500" data-speed="14">
+              <span class="seg__name">Косметический</span>
+              <span class="seg__price mono">4 500 ₽/м²</span>
+            </label>
+            <label class="seg">
+              <input type="radio" name="type" value="capital" data-rate="9800" data-speed="7" checked>
+              <span class="seg__name">Капитальный</span>
+              <span class="seg__price mono">9 800 ₽/м²</span>
+            </label>
+            <label class="seg">
+              <input type="radio" name="type" value="design" data-rate="14500" data-speed="5">
+              <span class="seg__name">Дизайнерский</span>
+              <span class="seg__price mono">14 500 ₽/м²</span>
+            </label>
+          </fieldset>
+
+          <div class="calc__area">
+            <div class="calc__area-row">
+              <label for="calc-area">Площадь квартиры</label>
+              <span class="calc__area-input">
+                <input class="mono" id="calc-area-num" type="number" inputmode="numeric" min="15" max="200" value="54" aria-label="Площадь, м²">
+                <span class="mono">м²</span>
+              </span>
+            </div>
+            <input class="range" id="calc-area" type="range" min="15" max="200" step="1" value="54">
+            <!-- Размерная линия, как на чертеже -->
+            <div class="dim" aria-hidden="true">
+              <span class="mono">15</span>
+              <span class="dim__line"></span>
+              <span class="mono">200 м²</span>
+            </div>
+          </div>
+
+          <div class="calc__result" aria-live="polite">
+            <div>
+              <p class="calc__label">Работы</p>
+              <p class="calc__sum mono" data-calc-sum>529 200 ₽</p>
+            </div>
+            <div>
+              <p class="calc__label">Срок</p>
+              <p class="calc__sum calc__sum--small mono" data-calc-time>8 недель</p>
+            </div>
+          </div>
+
+          <button class="btn btn--primary btn--block" type="submit" data-goal="calc_cta">Получить точную смету</button>
+          <p class="calc__foot">Точную цену назовём после бесплатного замера</p>
+        </form>
+      </div>
+      <!-- Линия лазерного уровня: фирменная деталь -->
+      <div class="laser" aria-hidden="true"></div>
+    </section>
+
+    <!-- Услуги и цены -->
+    <section class="section" id="services">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Услуги и цены</h2>
+          <p class="section__lead">Цены указаны за работу. Материалы покупаем по&nbsp;вашему списку или нашему, чеки прикладываем к&nbsp;отчёту без наценки.</p>
+        </div>
+
+        <div class="packages">
+          <article class="package">
+            <h3 class="package__name">Косметический</h3>
+            <p class="package__price"><span class="mono">4 500 ₽</span> за&nbsp;м²</p>
+            <p class="package__desc">Освежить квартиру без переноса стен и&nbsp;замены коммуникаций</p>
+            <ul class="ticks">
+              <li>Шпаклёвка и покраска стен или обои</li>
+              <li>Замена напольного покрытия</li>
+              <li>Покраска потолков</li>
+              <li>Замена розеток, выключателей, плинтусов</li>
+            </ul>
+            <p class="package__time"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> от 2 недель</p>
+            <a class="btn btn--ghost btn--block" href="#request" data-package="cosmetic" data-goal="package_select" data-goal-place="cosmetic">Выбрать</a>
+          </article>
+
+          <article class="package package--main">
+            <div class="package__top">
+              <h3 class="package__name">Капитальный</h3>
+              <span class="package__badge">Выбирают чаще всего</span>
+            </div>
+            <p class="package__price"><span class="mono">9 800 ₽</span> за&nbsp;м²</p>
+            <p class="package__desc">Квартира в&nbsp;старом фонде или новостройка без отделки</p>
+            <ul class="ticks">
+              <li>Демонтаж и вывоз мусора</li>
+              <li>Новая электрика и сантехника</li>
+              <li>Выравнивание стен по маякам, стяжка пола</li>
+              <li>Плитка в санузле и на кухне</li>
+              <li>Чистовая отделка и установка дверей</li>
+            </ul>
+            <p class="package__time"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> от 6 недель</p>
+            <a class="btn btn--light btn--block" href="#request" data-package="capital" data-goal="package_select" data-goal-place="capital">Выбрать</a>
+          </article>
+
+          <article class="package">
+            <h3 class="package__name">Дизайнерский</h3>
+            <p class="package__price"><span class="mono">14 500 ₽</span> за&nbsp;м²</p>
+            <p class="package__desc">Ремонт по готовому дизайн-проекту или&nbsp;с&nbsp;нашим дизайнером</p>
+            <ul class="ticks">
+              <li>Всё из капитального ремонта</li>
+              <li>Сложные потолки и скрытая подсветка</li>
+              <li>Скрытые двери и плинтусы</li>
+              <li>Авторский надзор дизайнера</li>
+            </ul>
+            <p class="package__time"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg> от 10 недель</p>
+            <a class="btn btn--ghost btn--block" href="#request" data-package="design" data-goal="package_select" data-goal-place="design">Выбрать</a>
+          </article>
+        </div>
+
+        <div class="pricelist">
+          <h3 class="pricelist__title">Отдельные работы</h3>
+          <table class="pricelist__table">
+            <caption class="visually-hidden">Цены на отдельные виды работ</caption>
+            <thead>
+              <tr><th scope="col">Работа</th><th scope="col">Единица</th><th scope="col">Цена</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Демонтаж стен и покрытий</td><td>м²</td><td class="mono">от 350 ₽</td></tr>
+              <tr><td>Штукатурка стен по маякам</td><td>м²</td><td class="mono">от 650 ₽</td></tr>
+              <tr><td>Стяжка пола</td><td>м²</td><td class="mono">от 550 ₽</td></tr>
+              <tr><td>Укладка плитки</td><td>м²</td><td class="mono">от 1 800 ₽</td></tr>
+              <tr><td>Укладка ламината или кварцвинила</td><td>м²</td><td class="mono">от 450 ₽</td></tr>
+              <tr><td>Покраска стен в два слоя</td><td>м²</td><td class="mono">от 380 ₽</td></tr>
+              <tr><td>Электромонтаж</td><td>точка</td><td class="mono">от 900 ₽</td></tr>
+              <tr><td>Сантехника под ключ</td><td>точка</td><td class="mono">от 2 500 ₽</td></tr>
+              <tr><td>Установка межкомнатной двери</td><td>шт.</td><td class="mono">от 4 200 ₽</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Галерея -->
+    <section class="section section--tint" id="works">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Готовые объекты</h2>
+          <p class="section__lead">Пока здесь планировки-заглушки. Замените их фотографиями из&nbsp;папки <code>img/works</code>, как описано в&nbsp;README.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Фильтр работ" data-filters>
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button class="chip" type="button" data-filter="flat" aria-pressed="false">Квартиры</button>
+          <button class="chip" type="button" data-filter="kitchen" aria-pressed="false">Кухни</button>
+          <button class="chip" type="button" data-filter="bath" aria-pressed="false">Ванные</button>
+          <button class="chip" type="button" data-filter="room" aria-pressed="false">Комнаты</button>
+        </div>
+
+        <ul class="gallery" data-gallery>
+          <li class="work work--feature" data-cat="flat">
+            <button class="work__btn" type="button" data-goal="gallery_open">
+              <img src="img/works/work-01.svg" alt="Планировка двухкомнатной квартиры на улице Речной" width="1200" height="900" loading="lazy">
+            </button>
+            <p class="work__cap"><span>Двушка на Речной, капитальный</span><span class="mono">54 м² · 9 нед.</span></p>
+          </li>
+          <li class="work" data-cat="kitchen">
+            <button class="work__btn" type="button" data-goal="gallery_open">
+              <img src="img/works/work-02.svg" alt="Планировка кухни-гостиной" width="1200" height="900" loading="lazy">
+            </button>
+            <p class="work__cap"><span>Кухня-гостиная</span><span class="mono">31 м² · 5 нед.</span></p>
+          </li>
+          <li class="work" data-cat="bath">
+            <button class="work__btn" type="button" data-goal="gallery_open">
+              <img src="img/works/work-03.svg" alt="Планировка ванной с душем" width="1200" height="900" loading="lazy">
+            </button>
+            <p class="work__cap"><span>Ванная с душевой</span><span class="mono">4,6 м² · 3 нед.</span></p>
+          </li>
+          <li class="work" data-cat="flat">
+            <button class="work__btn" type="button" data-goal="gallery_open">
+              <img src="img/works/work-04.svg" alt="Планировка студии у парка" width="1200" height="900" loading="lazy">
+            </button>
+            <p class="work__cap"><span>Студия у парка, дизайнерский</span><span class="mono">28 м² · 8 нед.</span></p>
+          </li>
+          <li class="work" data-cat="room">
+            <button class="work__btn" type="button" data-goal="gallery_open">
+              <img src="img/works/work-05.svg" alt="Планировка детской комнаты" width="1200" height="900" loading="lazy">
+            </button>
+            <p class="work__cap"><span>Детская</span><span class="mono">12 м² · 2 нед.</span></p>
+          </li>
+          <li class="work" data-cat="bath">
+            <button class="work__btn" type="button" data-goal="gallery_open">
+              <img src="img/works/work-06.svg" alt="Планировка совмещённого санузла" width="1200" height="900" loading="lazy">
+            </button>
+            <p class="work__cap"><span>Совмещённый санузел</span><span class="mono">3,8 м² · 3 нед.</span></p>
+          </li>
+          <li class="work" data-cat="kitchen">
+            <button class="work__btn" type="button" data-goal="gallery_open">
+              <img src="img/works/work-07.svg" alt="Планировка небольшой кухни" width="1200" height="900" loading="lazy">
+            </button>
+            <p class="work__cap"><span>Кухня в панельном доме</span><span class="mono">9 м² · 3 нед.</span></p>
+          </li>
+          <li class="work work--wide" data-cat="flat">
+            <button class="work__btn" type="button" data-goal="gallery_open">
+              <img src="img/works/work-08.svg" alt="Планировка трёхкомнатной квартиры в Заводском проезде" width="1600" height="900" loading="lazy">
+            </button>
+            <p class="work__cap"><span>Трёшка в Заводском проезде, капитальный</span><span class="mono">76 м² · 12 нед.</span></p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Этапы -->
+    <section class="section" id="steps">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Как проходит ремонт</h2>
+          <p class="section__lead">Шесть шагов от звонка до ключей. На&nbsp;каждом вы знаете, что происходит на&nbsp;объекте и&nbsp;сколько это стоит.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step">
+            <span class="step__n mono">1</span>
+            <h3 class="step__title">Заявка</h3>
+            <p>Перезваниваем, уточняем площадь и задачу, договариваемся о&nbsp;замере</p>
+            <p class="step__time mono">15 минут</p>
+          </li>
+          <li class="step">
+            <span class="step__n mono">2</span>
+            <h3 class="step__title">Замер и смета</h3>
+            <p>Инженер приезжает с&nbsp;лазерным дальномером, через день присылает смету по&nbsp;позициям</p>
+            <p class="step__time mono">1–2 дня</p>
+          </li>
+          <li class="step">
+            <span class="step__n mono">3</span>
+            <h3 class="step__title">Договор</h3>
+            <p>Фиксируем цену работ, сроки и&nbsp;график оплаты по&nbsp;этапам. Предоплата не&nbsp;больше 20%</p>
+            <p class="step__time mono">1 день</p>
+          </li>
+          <li class="step">
+            <span class="step__n mono">4</span>
+            <h3 class="step__title">Черновые работы</h3>
+            <p>Демонтаж, электрика, сантехника, стены и&nbsp;полы. Каждую пятницу присылаем фото и&nbsp;отчёт</p>
+            <p class="step__time mono">2–6 недель</p>
+          </li>
+          <li class="step">
+            <span class="step__n mono">5</span>
+            <h3 class="step__title">Чистовая отделка</h3>
+            <p>Плитка, покраска, полы, двери, свет. Прорабы проверяют каждый этап по&nbsp;чек-листу</p>
+            <p class="step__time mono">2–4 недели</p>
+          </li>
+          <li class="step">
+            <span class="step__n mono">6</span>
+            <h3 class="step__title">Приёмка</h3>
+            <p>Проходим квартиру вместе, устраняем замечания, делаем уборку и&nbsp;передаём ключи</p>
+            <p class="step__time mono">гарантия 3 года</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="section section--tint" id="reviews">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Отзывы клиентов</h2>
+          <p class="section__lead">Отзывы и&nbsp;имена придуманы для демонстрации макета, компания вымышленная.</p>
+        </div>
+
+        <div class="reviews">
+          <figure class="review review--lead">
+            <blockquote>
+              <p>Больше всего боялась, что смета вырастет вдвое, как у&nbsp;соседей. Не&nbsp;выросла: в&nbsp;середине работ нашли гнилую трубу в&nbsp;стене, заменили за&nbsp;свой счёт, потому что не&nbsp;заметили на&nbsp;замере. По&nbsp;пятницам я&nbsp;смотрела фото и&nbsp;ни разу не&nbsp;ездила на&nbsp;объект.</p>
+            </blockquote>
+            <figcaption>
+              <span class="review__name">Марина Ковылкина</span>
+              <span class="review__meta mono">двушка, 54 м² · март 2026</span>
+            </figcaption>
+          </figure>
+          <figure class="review">
+            <blockquote>
+              <p>Сделали ванную за&nbsp;три недели, как обещали. Плитку уложили ровно, швы совпадают даже на&nbsp;коробе.</p>
+            </blockquote>
+            <figcaption>
+              <span class="review__name">Тихон Верстаков</span>
+              <span class="review__meta mono">ванная, 4,6 м² · май 2026</span>
+            </figcaption>
+          </figure>
+          <figure class="review">
+            <blockquote>
+              <p>Брали студию от&nbsp;застройщика в&nbsp;бетоне. Помогли сократить смету на&nbsp;материалы: предложили замену плитки, разницы в&nbsp;итоге не&nbsp;видно.</p>
+            </blockquote>
+            <figcaption>
+              <span class="review__name">Алина и Пётр Ладушкины</span>
+              <span class="review__meta mono">студия, 28 м² · август 2026</span>
+            </figcaption>
+          </figure>
+          <figure class="review">
+            <blockquote>
+              <p>Задержались на&nbsp;четыре дня из-за поставки дверей, предупредили заранее и&nbsp;сделали скидку по&nbsp;договору.</p>
+            </blockquote>
+            <figcaption>
+              <span class="review__name">Аркадий Пластунов</span>
+              <span class="review__meta mono">трёшка, 76 м² · октябрь 2026</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Форма заявки -->
+    <section class="request" id="request">
+      <div class="wrap request__grid">
+        <div class="request__copy" id="contacts">
+          <h2>Посчитаем смету бесплатно</h2>
+          <p class="request__lead">Оставьте телефон. Перезвоним в&nbsp;течение 15&nbsp;минут в&nbsp;рабочее время и&nbsp;договоримся о&nbsp;замере.</p>
+
+          <ul class="contacts">
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+              <a href="tel:+79000000000" data-goal="phone_click" data-goal-place="contacts">+7 900 000-00-00</a>
+            </li>
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>
+              <span>Пн–сб, 9:00–20:00</span>
+            </li>
+            <li>
+              <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+              <span>Новоречинск, ул.&nbsp;Штукатурная, 12</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="form" id="request-form" novalidate data-request-form>
+          <div class="field">
+            <label for="f-name">Как к вам обращаться</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" maxlength="80" placeholder="Имя">
+          </div>
+
+          <div class="field">
+            <label for="f-phone">Телефон <span class="req" aria-hidden="true">*</span></label>
+            <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" required aria-describedby="f-phone-err">
+            <p class="field__error" id="f-phone-err" hidden>Введите номер полностью: 10 цифр после +7</p>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="f-type">Тип ремонта</label>
+              <select id="f-type" name="type">
+                <option value="">Пока не знаю</option>
+                <option value="cosmetic">Косметический</option>
+                <option value="capital">Капитальный</option>
+                <option value="design">Дизайнерский</option>
+                <option value="partial">Отдельные работы</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-area">Площадь, м²</label>
+              <input id="f-area" name="area" type="number" inputmode="numeric" min="1" max="1000" placeholder="54">
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="f-comment">Комментарий</label>
+            <textarea id="f-comment" name="comment" rows="3" maxlength="1000" placeholder="Например: новостройка без отделки, нужен ремонт к сентябрю"></textarea>
+          </div>
+
+          <!-- Ловушка для ботов: люди это поле не видят -->
+          <div class="hp" aria-hidden="true">
+            <label for="f-website">Сайт</label>
+            <input id="f-website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <label class="check">
+            <input type="checkbox" name="consent" required aria-describedby="f-consent-err">
+            <span>Согласен на обработку персональных данных для связи со мной</span>
+          </label>
+          <p class="field__error" id="f-consent-err" hidden>Без согласия мы не сможем вам перезвонить</p>
+
+          <button class="btn btn--light btn--block" type="submit" data-submit>
+            <span data-submit-label>Отправить заявку</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg>
+          </button>
+
+          <div class="form__status" role="status" aria-live="polite" data-form-status hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__row">
+      <a class="logo logo--light" href="#top">
+        <svg class="logo__mark" aria-hidden="true"><use href="#i-mark"/></svg>
+        <span>Отвес</span>
+      </a>
+      <p class="footer__note">Вымышленная компания. Учебный проект для портфолио: название, адрес, телефон, цены и&nbsp;отзывы придуманы.</p>
+      <p class="footer__copy mono">© 2026</p>
+    </div>
+  </footer>
+
+  <!-- Нижняя панель на телефоне -->
+  <div class="mobile-bar" data-mobile-bar>
+    <a class="btn btn--ghost" href="tel:+79000000000" data-goal="phone_click" data-goal-place="mobile_bar">
+      <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+      Позвонить
+    </a>
+    <a class="btn btn--primary" href="#request" data-goal="cta_click" data-goal-place="mobile_bar">Оставить заявку</a>
+  </div>
+
+  <!-- Просмотр фото -->
+  <dialog class="lightbox" data-lightbox aria-label="Просмотр работы">
+    <figure class="lightbox__fig">
+      <!-- картинку подставляет js/main.js -->
+      <figcaption class="lightbox__cap" data-lightbox-cap></figcaption>
+    </figure>
+    <button class="lightbox__btn lightbox__close" type="button" data-lightbox-close aria-label="Закрыть">
+      <svg class="icon" aria-hidden="true"><use href="#i-x"/></svg>
+    </button>
+    <button class="lightbox__btn lightbox__prev" type="button" data-lightbox-prev aria-label="Предыдущая работа">
+      <svg class="icon" aria-hidden="true"><use href="#i-left"/></svg>
+    </button>
+    <button class="lightbox__btn lightbox__next" type="button" data-lightbox-next aria-label="Следующая работа">
+      <svg class="icon" aria-hidden="true"><use href="#i-right"/></svg>
+    </button>
+  </dialog>
+
+  <noscript><p class="noscript">Для отправки заявки включите JavaScript или позвоните: +7 900 000-00-00</p></noscript>
+
+  <script src="js/config.js"></script>
+  <script src="js/metrika.js"></script>
+  <script src="js/telegram.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

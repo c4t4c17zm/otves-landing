@@ -1,0 +1,25 @@
+# /etc/systemd/system/otves-bot.service
+# Проверьте путь к проекту (WorkingDirectory) и к node (`which node`).
+[Unit]
+Description=Otves lead bot (grammY + HTTP endpoint)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=otves
+WorkingDirectory=/opt/otves-landing/bot
+ExecStart=/usr/bin/node src/index.js
+Restart=always
+RestartSec=5
+Environment=NODE_ENV=production
+
+# Ограничения: сервису нужен только каталог проекта на чтение
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadOnlyPaths=/opt/otves-landing/bot
+
+[Install]
+WantedBy=multi-user.target

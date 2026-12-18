@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<rect width="1200" height="900" fill="#d9d5cb"/>
+<rect y="0" width="1200" height="900" fill="#fff" opacity=".18"/>
+<g stroke="#9a968b" stroke-width="2" fill="none"><path d="M150 130h900M150 114v32M1050 114v32"/></g>
+<rect x="530" y="110" width="140" height="40" fill="#d9d5cb"/><text x="600" y="139" font-family="JetBrains Mono, monospace" font-size="26" fill="#7c796f" text-anchor="middle">10 200</text>
+<rect x="150" y="200" width="400" height="320" fill="none" stroke="#7c796f" stroke-width="8"/>
+<text x="350" y="356" font-family="Onest, Arial, sans-serif" font-size="30" fill="#7c796f" text-anchor="middle">Гостиная</text>
+<text x="350" y="392" font-family="JetBrains Mono, monospace" font-size="24" fill="#9a968b" text-anchor="middle">19,6 м²</text>
+<rect x="550" y="200" width="300" height="320" fill="none" stroke="#7c796f" stroke-width="8"/>
+<text x="700" y="356" font-family="Onest, Arial, sans-serif" font-size="30" fill="#7c796f" text-anchor="middle">Спальня</text>
+<text x="700" y="392" font-family="JetBrains Mono, monospace" font-size="24" fill="#9a968b" text-anchor="middle">14,1 м²</text>
+<rect x="850" y="200" width="200" height="200" fill="none" stroke="#7c796f" stroke-width="8"/>
+<text x="950" y="296" font-family="Onest, Arial, sans-serif" font-size="24" fill="#7c796f" text-anchor="middle">Кухня</text>
+<text x="950" y="332" font-family="JetBrains Mono, monospace" font-size="20" fill="#9a968b" text-anchor="middle">8,9 м²</text>
+<rect x="850" y="400" width="200" height="120" fill="none" stroke="#7c796f" stroke-width="8"/>
+<text x="950" y="456" font-family="Onest, Arial, sans-serif" font-size="24" fill="#7c796f" text-anchor="middle">С/у</text>
+<text x="950" y="492" font-family="JetBrains Mono, monospace" font-size="20" fill="#9a968b" text-anchor="middle">3,7 м²</text>
+<rect x="150" y="520" width="550" height="240" fill="none" stroke="#7c796f" stroke-width="8"/>
+<text x="425" y="636" font-family="Onest, Arial, sans-serif" font-size="30" fill="#7c796f" text-anchor="middle">Прихожая</text>
+<text x="425" y="672" font-family="JetBrains Mono, monospace" font-size="24" fill="#9a968b" text-anchor="middle">7,4 м²</text>
+<rect x="700" y="520" width="350" height="240" fill="none" stroke="#7c796f" stroke-width="8"/>
+<text x="875" y="636" font-family="Onest, Arial, sans-serif" font-size="30" fill="#7c796f" text-anchor="middle">Лоджия</text>
+<text x="875" y="672" font-family="JetBrains Mono, monospace" font-size="24" fill="#9a968b" text-anchor="middle">5,2 м²</text>
+<path d="M350 760 a60 60 0 0 1 60 -60" fill="none" stroke="#9a968b" stroke-width="3"/>
+<text x="1170" y="870" font-family="JetBrains Mono, monospace" font-size="20" fill="#9a968b" text-anchor="end">заглушка 01 · 1200×900</text>
+</svg>

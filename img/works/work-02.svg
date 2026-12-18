@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+<rect width="1200" height="900" fill="#d7d3c3"/>
+<rect y="0" width="1200" height="900" fill="#fff" opacity=".18"/>
+<g stroke="#9a968b" stroke-width="2" fill="none"><path d="M150 130h900M150 114v32M1050 114v32"/></g>
+<rect x="530" y="110" width="140" height="40" fill="#d7d3c3"/><text x="600" y="139" font-family="JetBrains Mono, monospace" font-size="26" fill="#7c796f" text-anchor="middle">7 400</text>
+<rect x="150" y="200" width="580" height="560" fill="none" stroke="#7c796f" stroke-width="8"/>
+<text x="440" y="476" font-family="Onest, Arial, sans-serif" font-size="30" fill="#7c796f" text-anchor="middle">Кухня-гостиная</text>
+<text x="440" y="512" font-family="JetBrains Mono, monospace" font-size="24" fill="#9a968b" text-anchor="middle">31,0 м²</text>
+<rect x="730" y="200" width="320" height="300" fill="none" stroke="#7c796f" stroke-width="8"/>
+<text x="890" y="346" font-family="Onest, Arial, sans-serif" font-size="30" fill="#7c796f" text-anchor="middle">Ниша</text>
+<text x="890" y="382" font-family="JetBrains Mono, monospace" font-size="24" fill="#9a968b" text-anchor="middle">6,2 м²</text>
+<rect x="730" y="500" width="320" height="260" fill="none" stroke="#7c796f" stroke-width="8"/>
+<text x="890" y="626" font-family="Onest, Arial, sans-serif" font-size="30" fill="#7c796f" text-anchor="middle">Кладовая</text>
+<text x="890" y="662" font-family="JetBrains Mono, monospace" font-size="24" fill="#9a968b" text-anchor="middle">3,1 м²</text>
+<path d="M350 760 a60 60 0 0 1 60 -60" fill="none" stroke="#9a968b" stroke-width="3"/>
+<text x="1170" y="870" font-family="JetBrains Mono, monospace" font-size="20" fill="#9a968b" text-anchor="end">заглушка 02 · 1200×900</text>
+</svg>
